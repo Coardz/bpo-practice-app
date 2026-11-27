@@ -1,0 +1,10 @@
+{
+  "name": "Nesting Prep Gym",
+  "description": "Practice gym for first-time Filipino BPO agents preparing for a US credit card customer service account at fictional Sample Credit Bank.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
